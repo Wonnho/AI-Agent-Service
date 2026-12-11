@@ -1,0 +1,12 @@
+[project]
+name = "part2"
+version = "0.1.0"
+description = "에이전트가 사용할 Tool의 구조와 정의 방식을 익히고, 입력 스키마와 예외 처리, Tool 목록 관리 방법"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "langchain>=1.5.0",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.8.1",
+    "python-dotenv>=1.2.4",
+    ]
